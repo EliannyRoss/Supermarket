@@ -1,0 +1,16 @@
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\bin\Debug\Proyecto Final.exe.config
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\bin\Debug\Proyecto Final.exe
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\bin\Debug\Proyecto Final.pdb
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto Final.csproj.AssemblyReference.cache
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto_Final.Properties.Resources.resources
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto Final.csproj.GenerateResource.cache
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto Final.csproj.CoreCompileInputs.cache
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto Final.exe
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto Final.pdb
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto final\Proyecto Final\obj\Debug\Proyecto_Final.Log_InForm.resources
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto final\Proyecto Final\obj\Debug\Proyecto_Final.IntermedioForm.resources
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto final\Proyecto Final\obj\Debug\Proyecto_Final.InventarioForm.resources
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto final\Proyecto Final\obj\Debug\Proyecto_Final.DetailsForm.resources
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\obj\Debug\Proyecto_Final.VentasForm.resources
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\bin\Debug\TiendaDataBase.mdf
+C:\Users\Elianny\Desktop\proyectos c#\Proyecto Final\Proyecto Final\bin\Debug\TiendaDataBase_log.ldf
